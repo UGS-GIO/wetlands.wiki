@@ -37,5 +37,5 @@ Calcite (UGS's current, full-screen web mapping application user interface)
 <b>6) Please outline any other functionality you require in this document:</b>
 -Download functionality
 
-<b>Begin creating content for "About Panel" <a href="https://github.com/UGS-GIO/wetlands/wiki/About-Panel-(for-review)" target="_blank">here</a></b>
+<b>Begin creating content for "About Panel" <a href="https://github.com/UGS-GIO/wetlands/wiki/About-Panel" target="_blank">here</a></b>
 
