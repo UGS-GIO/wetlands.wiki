@@ -1,0 +1,49 @@
+<h2><b>Take a look at <a href="https://geology.utah.gov/apps/qfaults/index.html" target="_blank"> qFaults' "About Panel"</a> for a good template for the following items)</b>:</h2>
+<h3>1) About Application (required):</h3>
+
+                    <p><strong>UTAH WETLANDS</strong></p>
+                    <p align="justify"> The Utah Geological Survey (UGS) is part of an ongoing effort to develop a comprehensive, statewide wetland mapping program with the goal of updating spatial data for wetland resources across the state. All Utah wetlands are mapped to National Wetland Inventory (NWI) standards developed by the U.S. Fish and Wildlife Service; however, mapping is not meant to be used as the basis for a jurisdictional wetland delineation. This map contains the most up-to-date NWI data for the state as well as additional information on wetland resources in the state, including links to reports from wetland field assessment studies and distributional data for sensitive amphibian species. See Database Contents for more information on the data in this map.
+                    </p>
+                    <br>
+                    <p><strong>Contact</strong>
+                    </p><p></p><ul>
+                        <li><a href="mailto:dmenuz@utah.gov">Diane Menuz </a>- 801.538.7436</li>
+                        </ul><p></p>
+                    <br>
+                    <p><strong>Links to Related Information</strong></p>
+                    <p></p><ul>
+                        <li><a href="https://geology.utah.gov/resources/wetlands/"><span>Utah Wetland Information Center</span></a><span> for information on wetlands and UGS wetland research</span></li>
+                        <li><span><a href="https://www.fws.gov/wetlands/Data/Data-Download.html">National Wetlands Inventory</a> for downloads of the original NWI data</span></li>
+                        <li><span><a href="http://www.spk.usace.army.mil/Missions/Regulatory/Contacts/Contact-Your-Local-Office/">U.S. Army Corps of Engineers District Offices</a> for information about wetland regulations and jurisdictional wetland delineations</span></li>
+                        </ul>
+               
+       
+<h3>2) Database Contents</h3><br>
+                    <p><strong>BOUNDARIES</strong></p>
+                    <p style="padding-left: 30px; text-align: left;"><strong>River basins and subbasins</strong></p>
+                    <p style="padding-left: 30px; text-align: left;"><span style="font-weight: 400;">Basins and subbasin watershed boundaries were obtained from the U.S. Geological Survey’s (USGS) 6-digit and 8-digit Hydrologic Unit Code (HUC) boundaries and clipped to the Utah state boundary. </span></p>
+                    <p><strong>WETLAND MAPPING</strong></p>
+                    <p style="padding-left: 30px; text-align: left;"><strong>Wetland polygons, wetland outlines, and riverine features</strong></p>
+                    <p style="padding-left: 30px; text-align: left;"><i><span style="font-weight: 400;">Wetlands spatial data were produced from a combination of aerial imagery examination and on-the-ground assessment and are not meant to be used as the basis for a jurisdictional wetland delineation. </span></i><span style="font-weight: 400;">Wetland data are derived from the U.S. Fish and Wildlife Service’s </span><a href="https://www.fws.gov/wetlands/"><span style="font-weight: 400;">National Wetlands Inventory</span></a><span style="font-weight: 400;"> (NWI) and are up-to-date as of May 8, 2019. NWI attributes wetlands with codes from the Cowardin Classification System; codes can be interpreted </span><a href="https://www.fws.gov/wetlands/data/wetland-codes.html"><span style="font-weight: 400;">online</span></a><span style="font-weight: 400;">. Polygons mapped as riverine are in a separate layer from other NWI features because of the large size of the data. Riverine features depict predominantly unvegetated habitat contained within a natural or artificial channel.</span></p>
+                    <p style="padding-left: 30px; text-align: left;"><strong>Mapping metadata</strong></p>
+                    <p style="padding-left: 30px; text-align: left;"><span style="font-weight: 400;">Metadata are a description of wetland mapping projects, including the scale at which mapping was conducted and the imagery year used for the mapping. Some mapping projects include supplemental map information that describes the projects in more detail.</span></p>
+                    <p><strong>HYDRIC SOIL CLASSES</strong></p>
+                    <p style="padding-left: 30px; text-align: left;"><span style="font-weight: 400;"></span>The hydric soil classes data were produced by the Natural Resources Consevation Service and depict soils that are saturated for periods of time long enough to create wetland conditions. This data layer is maintained by <a href="https://www.arcgis.com/home/item.html?id=2be45af986af4624839cedae883faf47"><span style="font-weight: 400;">ESRI.</span></a></p>
+                    <p><strong>WETLAND CONDITION</strong></p>
+                    <p style="padding-left: 30px; text-align: left;"><strong>Wetland stressors</strong></p>
+                    <p style="padding-left: 30px; text-align: left;"><span style="font-weight: 400;">UGS created a landscape stress model for the state of Utah, focused on stressors likely to impact wetlands, including agriculture, development, hydrologic manipulations, and linear disturbances such as roads and pipelines. See Menuz (2015) for more information on the development of the landscape stress model.</span></p>
+                    <p style="padding-left: 30px; text-align: left;"><strong>Wetland assessment projects</strong></p>
+                    <p style="padding-left: 30px; text-align: left;"><span style="font-weight: 400;">UGS has conducted field studies to evaluate the condition and potential function of Utah’s wetlands. These studies provide baseline information such as the types of wetlands, abundance and severity of common stressors, and rare and common wetland plants in each study area. The wetland assessments project layer shows the boundaries where assessment projects have taken place, with a link to the associated reports when available.</span></p>
+                    <p><strong>WETLAND-DEPENDENT SPECIES</strong></p>
+                    <p style="padding-left: 30px;"><strong>Sensitive amphibian ranges and habitat</strong></p>
+                    <p style="padding-left: 30px;"><span style="font-weight: 400;">County-level data on species’ ranges were compiled from the Utah Conservation Data Center (2017) and the National Amphibian Atlas (U.S. Geological Survey, 2014). Final presence/absence designations for each county where the two sources disagreed were based on a combination of literature review and best professional judgment. Elevation range and habitat descriptions were developed through consultation with three primary sources (Green and others, 2014; IUCN, 2017; AmphibiaWeb, 2018) and additional literature review.</span></p>
+                    <p><strong>LAND OWNERSHIP</strong></p>
+                    <p style="padding-left: 30px;"><span style="font-weight: 400;">Land ownership data are maintained by the Bureau of Land Management and the State of Utah School and Institutional Trust Lands Administration and are described in more detail <a href="https://gis.utah.gov/data/cadastre/land-ownership/"><span style="font-weight: 400;">here.</span></a></span></p>      
+
+<h3>3) Disclaimer</h3>
+                    <p><strong>Disclaimer</strong></p>
+                    <p><span>This product represents a compilation of information from both the Utah Geological Survey and external sources. The Utah Department of Natural Resources, Utah Geological Survey, makes no warranty, expressed or implied, regarding its suitability for a particular use. The Utah Department of Natural Resources, Utah Geological Survey, shall not be liable under any circumstances for any direct, indirect, special, incidental, or consequential damages with respect to claims by users of this product.</span></p>
+<p><span>Wetlands spatial data were produced from a combination of aerial imagery examination and on-the-ground assessment and are not meant to be used as the basis for a jurisdictional wetland delineation. Wetlands across much of the state were mapped in the 1980s at a coarse resolution; some wetlands may have been inadvertently omitted and other wetlands may no longer exist or may not be considered jurisdictional. Please contact your local U.S. Army Corps of Engineers office if you are unsure of the status of a wetland on your property.</span></p>
+<p><span>County-level data on species’ ranges were compiled from the Utah Conservation Data Center (2017) and the National Amphibian Atlas (U.S. Geological Survey, 2014); however, species may be found outside of the listed counties, elevation ranges, and habitat types.</span></p>
+
+<b>7) Application Instructions</b>
