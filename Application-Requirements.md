@@ -3,7 +3,7 @@ Calcite (UGS's current, full-screen web mapping application user interface)
 
 <h3><b>Project Timing:</b></h3>
 <b>What time does this project need completed by?</b>
--N/A (not grant-funded)
+-N/A (maintenance as needed)
 
 <h3><b>Project Charge Code:</b></h3>
 <b>1)What is the charge code?</b>
