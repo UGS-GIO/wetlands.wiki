@@ -7,13 +7,16 @@ Calcite (UGS's current, full-screen web mapping application user interface)
 
 <h3><b>Project Charge Code:</b></h3>
 <b>1)What is the charge code?</b>
+-UW18
+-UW19
+
+<b>2)How many hours can Web Services charge to it?</b>
 -UW18 (100 hours)
 -UW19 (200 hours)
 
-<b>2)How many hours can Web Services charge to it?</b>
--N/A
-
 <h3><b>Project Scope:</b></h3>
+<b>**see [Colorado's Application](https://cnhp.colostate.edu/cwic/tools/summaries/?GeoScaleID=2) for a possible example.**</b><br><br>
+
 <b>1) What data layer(s) do you want? (point/polygon/line/raster)</b>
 -Boundaries
 -Wetland Mapping
