@@ -7,7 +7,8 @@ Calcite (UGS's current, full-screen web mapping application user interface)
 
 <h3><b>Project Charge Code:</b></h3>
 <b>1)What is the charge code?</b>
--UW19
+-UW18 (100 hours)
+-UW19 (200 hours)
 
 <b>2)How many hours can Web Services charge to it?</b>
 -N/A
