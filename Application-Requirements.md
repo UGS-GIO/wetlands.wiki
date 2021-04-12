@@ -26,10 +26,10 @@ Calcite (UGS's current, full-screen web mapping application user interface)
 -Land Ownership
 
 <b>2) What do you want the popups to look like?</b>
--needs filled out
+-https://docs.google.com/spreadsheets/d/1zDJkZQA3YGEFaqqUdxCgjwvkCI7GL2Y8FJVin9t-OPw/edit#gid=0
 
 <b>3) What attributes do you want shown in the popups?</b>
--See Martha's DB Design Wiki (wiki or something of Martha's choosing)
+-https://docs.google.com/spreadsheets/d/1zDJkZQA3YGEFaqqUdxCgjwvkCI7GL2Y8FJVin9t-OPw/edit#gid=0
 
 <b>4) What layers do you want on by default?</b>
 -Boundaries
