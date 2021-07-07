@@ -20,6 +20,10 @@ G:\Shared drives\UGS_Wetlands\Projects\LandscapeData\metricDescriptionAndPopups_
 
 Google sheet of database structure (including relationships):
 
+Domains: None
+
+Subtypes: None
+
 Service schema: https://lucid.app/lucidchart/invitations/accept/inv_d7aed1cb-0775-4615-8ee1-8ea852bb4583?viewport_loc=33%2C57%2C2219%2C1065%2C0_0
 
 # 3. Permissions
