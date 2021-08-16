@@ -15,7 +15,7 @@ Final gdb: \\168.180.168.181\geology\html\apps\mxd\wetlands\Utah_Wetland_Data.gd
 
 # 2. Schema
 
-Landscape Layers popup directions and schema: 
+Landscape Layers popup directions and schema: https://docs.google.com/spreadsheets/d/1zDJkZQA3YGEFaqqUdxCgjwvkCI7GL2Y8FJVin9t-OPw/edit#gid=0 
 G:\Shared drives\UGS_Wetlands\Projects\LandscapeData\metricDescriptionAndPopups_20210517.xlsx
 
 Google sheet of database structure (including relationships):
