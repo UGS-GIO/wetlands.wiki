@@ -7,7 +7,8 @@ Working map:   G:\My Drive\PROJECTS\Wetlands\map\working_map\Wetlands_WorkingMap
 Working gdb:  G:\My Drive\PROJECTS\Wetlands\map\working_map\Wetlands_WorkingMap\Wetlands_WorkingMap.gdb
 
 Final map:   \\168.180.168.181\geology\html\apps\mxd\wetlands\WetlandsAppUpdate  
-As of July 7, not all mxd's have been imported into the Final PRO map. The only MXD's in the final map are the ones that have had to be republished since the PRO map was made. 
+As of July 7, not all mxd's have been republished from PRO yet. 
+
 The mxd's for import are here: \\168.180.168.181\geology\html\apps\mxd\wetlands
 
 Final gdb: \\168.180.168.181\geology\html\apps\mxd\wetlands\Utah_Wetland_Data.gdb and \\168.180.168.181\geology\html\apps\mxd\wetlands\WetlandsAppUpdate
