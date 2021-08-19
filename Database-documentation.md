@@ -11,7 +11,7 @@ As of July 7, not all mxd's have been imported into the Final PRO map. The only 
 The mxd's for import are here: \\168.180.168.181\geology\html\apps\mxd\wetlands
 
 Final gdb: \\168.180.168.181\geology\html\apps\mxd\wetlands\Utah_Wetland_Data.gdb
- - all datasets are tagged with _WGS (the fc's have been projected into WKID 3857 for the web application)
+ - the fc's have been projected into WKID 3857 for the web application
 
 # 2. Schema
 
