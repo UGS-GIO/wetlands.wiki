@@ -28,6 +28,12 @@ Subtypes: None
 
 Service schema: https://lucid.app/lucidchart/invitations/accept/inv_d7aed1cb-0775-4615-8ee1-8ea852bb4583?viewport_loc=33%2C57%2C2219%2C1065%2C0_0
 
+HUC 8 and HUC 12 landscape layers, surface water fields: (i.e. fields that start with surface_water_...)
+The p-value and tau - round to three digits
+slope - round to two
+
+
+
 # 3. Permissions
 
 The working map is only accessible by the Data Manager. The final map is accessible by the Data Services team. 
