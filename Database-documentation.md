@@ -6,6 +6,8 @@ Working map:   G:\My Drive\PROJECTS\Wetlands\map\working_map\Wetlands_WorkingMap
 
 Working gdb:  G:\My Drive\PROJECTS\Wetlands\map\working_map\Wetlands_WorkingMap\Wetlands_WorkingMap.gdb
 
+*Before working on any new data, transfer the data from the final GDB into the working GDB. 
+
 Final map:   \\168.180.168.181\geology\html\apps\mxd\wetlands\WetlandsAppUpdate  
 As of July 7, not all mxd's have been republished from PRO yet. 
 
