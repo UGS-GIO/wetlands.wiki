@@ -28,6 +28,8 @@ Domains: None
 
 Subtypes: None
 
+Relationships: Relationship class in Wetland Condition layers - between "Wetland Assessment projects" and "Wetland Assessment Study Results" - They are related on the project field. One project in the "Wetland Assessment projects" to many study results in the "Wetland Assessment Study Results"
+
 Service schema: https://lucid.app/lucidchart/invitations/accept/inv_d7aed1cb-0775-4615-8ee1-8ea852bb4583?viewport_loc=33%2C57%2C2219%2C1065%2C0_0
 
 **HUC 8 and HUC 12 landscape layers, surface water fields: (i.e. fields that start with surface_water_...)**
