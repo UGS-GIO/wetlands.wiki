@@ -55,4 +55,4 @@ Diane makes a github issue for new data or data changes. In the issue, she provi
 Twice per year
 
 # 6. Data services
-https://github.com/UGS-GIO/Minerals-Metals/wiki/Data-Service-locations
+https://github.com/UGS-GIO/wetlands/wiki/Data-Service-locations
