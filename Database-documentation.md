@@ -22,7 +22,7 @@ Final gdb: \\168.180.168.181\geology\html\apps\mxd\wetlands\Utah_Wetland_Data.gd
 Landscape Layers popup directions and schema: https://docs.google.com/spreadsheets/d/1zDJkZQA3YGEFaqqUdxCgjwvkCI7GL2Y8FJVin9t-OPw/edit#gid=0 
 G:\Shared drives\UGS_Wetlands\Projects\LandscapeData\metricDescriptionAndPopups_20210517.xlsx
 
-Google sheet of database structure (including relationships):
+Database structure (including relationships):https://lucid.app/lucidchart/8682a837-2440-4097-88e6-c56b16aca41b/edit?invitationId=inv_d1579a00-5404-4d58-b652-a45efe2b3e32
 
 Domains: None
 
@@ -30,7 +30,6 @@ Subtypes: None
 
 Relationships: Relationship class in Wetland Condition layers - between "Wetland Assessment projects" and "Wetland Assessment Study Results" - They are related on the project field. One project in the "Wetland Assessment projects" to many study results in the "Wetland Assessment Study Results"
 
-Service schema: https://lucid.app/lucidchart/invitations/accept/inv_d7aed1cb-0775-4615-8ee1-8ea852bb4583
 
 **HUC 8 and HUC 12 landscape layers, surface water fields: (i.e. fields that start with surface_water_...)**
 
