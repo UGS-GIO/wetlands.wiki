@@ -8,14 +8,17 @@ Working gdb:  G:\My Drive\PROJECTS\Wetlands\map\working_map\Wetlands_WorkingMap\
 
 *Before editing web data, transfer the data from the final GDB into the working GDB. 
 
-Final map:   \\168.180.168.181\geology\html\apps\mxd\wetlands\WetlandsAppUpdate  
+Final map:   \\geology.utah.gov\geology\html\apps\mxd\wetlands\WetlandsAppUpdate  
 As of July 7, not all mxd's have been republished from PRO yet. 
 
-The mxd's for import are here: \\168.180.168.181\geology\html\apps\mxd\wetlands
+The mxd's for import are here: \\geology.utah.gov\geology\html\apps\mxd\wetlands
 
-Final gdb: \\168.180.168.181\geology\html\apps\mxd\wetlands\Utah_Wetland_Data.gdb and \\168.180.168.181\geology\html\apps\mxd\wetlands\WetlandsAppUpdate
+**Final gdb:** \\geology.utah.gov\geology\html\apps\mxd\wetlands\Utah_Wetland_Data.gdb and \\168.180.168.181\geology\html\apps\mxd\wetlands\WetlandsAppUpdate
 
  - the fc's have been projected into WKID 3857 for the web application
+
+**Final downloadable geodatabase of landscape, project, and study data**
+\geology.utah.gov\www\html\apps\wetlands\appfiles\Wetlands_Landscape_StudyResults.zip
 
 # 2. Schema
 
