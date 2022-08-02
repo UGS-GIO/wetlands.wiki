@@ -8,7 +8,7 @@ Working gdb:  G:\My Drive\PROJECTS\Wetlands\map\working_map\Wetlands_WorkingMap\
 
 *Before editing web data, transfer the data from the final GDB into the working GDB. 
 
-Final map:   \\geology.utah.gov\geology\html\apps\mxd\wetlands\WetlandsAppUpdate  
+Final map:   \\geology.utah.gov\www\html\apps\mxd\wetlands\WetlandsAppUpdate
 As of July 7, not all mxd's have been republished from PRO yet. 
 
 The mxd's for import are here: \\geology.utah.gov\geology\html\apps\mxd\wetlands
