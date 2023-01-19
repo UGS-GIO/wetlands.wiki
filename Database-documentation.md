@@ -22,7 +22,7 @@ The mxd's for import are here: \\geology.utah.gov\geology\html\apps\mxd\wetlands
 
 # 2. Schema
 
-Landscape Layers popup directions and schema: https://docs.google.com/spreadsheets/d/1zDJkZQA3YGEFaqqUdxCgjwvkCI7GL2Y8FJVin9t-OPw/edit#gid=0 
+Web popup directions and schema: https://docs.google.com/spreadsheets/d/1zDJkZQA3YGEFaqqUdxCgjwvkCI7GL2Y8FJVin9t-OPw/edit#gid=0 
 G:\Shared drives\UGS_Wetlands\Projects\LandscapeData\metricDescriptionAndPopups_20210517.xlsx
 
 Database structure (including relationships):https://lucid.app/lucidchart/8682a837-2440-4097-88e6-c56b16aca41b/edit?invitationId=inv_d1579a00-5404-4d58-b652-a45efe2b3e32
